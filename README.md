@@ -4,9 +4,7 @@
 - studying for university 
 - learning chinese
 - learning 3d low-poly character design and modeling
-- co-developing a videogame
-
-- up to: learn rust
+- learning rust (beginner)
 
 ---
 Socials:<br />
